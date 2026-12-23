@@ -1,35 +1,35 @@
-# 2026 Revenue & Budget Analysis – Minh An Distribution
+# Phân tích Doanh thu & Ngân sách 2026 – Công ty Minh An
 
-Analysis of sales data for a distribution company (fictional data) using **Python (pandas, matplotlib, seaborn)**, answering three questions from the CFO:
-**How much did we sell? Where do we make profit? Did we hit the budget?**
+Dự án phân tích dữ liệu bán hàng của một công ty phân phối (dữ liệu giả lập) bằng **Python (pandas, matplotlib, seaborn)**, trả lời 3 câu hỏi của Giám đốc Tài chính:
+**Bán được bao nhiêu? Lãi ở đâu? Có đạt ngân sách không?**
 
-## Data
-- `minh_an_2026.xlsx` – 1,171 sales transactions in 2026 (3 regions, 3 channels, 8 products) + monthly revenue budget by region.
+## Dữ liệu
+- `minh_an_2026.xlsx` – 1.171 giao dịch năm 2026 (3 miền, 3 kênh, 8 sản phẩm) + ngân sách doanh thu theo tháng × miền.
 
-## Files
-- `MinhAn.py` – analysis code (comments in Vietnamese)
-- `minh_an_2026.xlsx` – data (fictional)
-- `*.png` – charts (labels in Vietnamese)
+## Các file
+- `Minh_An.py` – code phân tích
+- `minh_an_2026.xlsx` – dữ liệu (giả lập)
+- `*.png` – biểu đồ
 
-## Steps
-1. Data cleaning: removed 6 duplicate rows, handled 4 missing sales channels
-2. Calculated revenue, COGS and gross profit
-3. Analysed by month, region, category, product and channel
-4. Compared actuals with budget (Budget vs Actual)
-5. Visualised results and made recommendations
+## Các bước
+1. Làm sạch dữ liệu: loại 6 dòng trùng, xử lý 4 ô thiếu kênh bán
+2. Tính doanh thu, giá vốn, lợi nhuận gộp
+3. Phân tích theo tháng, miền, nhóm hàng, sản phẩm, kênh
+4. So sánh thực tế với ngân sách (Budget vs Actual)
+5. Trực quan hóa và đưa ra đề xuất
 
-## Key findings
-- Revenue of 7.0 billion VND, **98.5%** of budget; gross margin **28.3%**.
-- Strong seasonality: peaks in February (Tet) and December, lowest in March.
-- Home Appliances generates 53% of revenue with the highest margin (29.5%); Beverages has the lowest margin (26.5%).
+## Kết quả chính
+- Doanh thu 7,0 tỷ đồng, đạt **98,5%** ngân sách; biên lợi nhuận gộp **28,3%**.
+- Doanh thu theo mùa vụ: đỉnh tháng 2 (Tết) và tháng 12, đáy tháng 3.
+- Gia dụng đóng góp 53% doanh thu với biên cao nhất (29,5%); Đồ uống biên thấp nhất (26,5%).
 
-![Actual vs Budget](thuc_te_vs_ngan_sach.png)
-![Margin by category](bien_nhom_hang.png)
-![% of budget by region](pct_theo_vung.png)
+![Thực tế vs Ngân sách](thuc_te_vs_ngan_sach.png)
+![Biên LN theo nhóm hàng](bien_nhom_hang.png)
+![% đạt ngân sách theo miền](pct_theo_vung.png)
 
-## Recommendations
-- Build the budget and inventory plan around seasonality.
-- Review discount terms for Beverages in the Supermarket channel.
+## Đề xuất
+- Lập ngân sách và kế hoạch tồn kho theo mùa vụ.
+- Rà soát chính sách chiết khấu nhóm Đồ uống ở kênh Siêu thị.
 
-## Tools
+## Công cụ
 Python 3, pandas, matplotlib, seaborn, VS Code
